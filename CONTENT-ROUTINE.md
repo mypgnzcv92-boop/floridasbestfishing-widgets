@@ -539,7 +539,8 @@ Seasonal overlay on lead time. ✅ = already covered, don't re-queue:
   `tripletail` — taking the checker from 23 to 26**, and `verified: '2026-12-27'` stamped on the
   15 species read against FWC this run. ⚠️ **The Season Checker page (1572) copy still says
   "22 species"** — it was already wrong at 23 and is now wrong at 26. Fix on the next pass.
-  ⚠⚠ **§2 FINDING — BLOCKED, NEEDS WILLIAM.** The post-flip corpus scan found testing claims the
+  ✅ **§2 FINDING — RESOLVED SITE-WIDE, see the entry below.** (Was blocked; William approved.)
+  ℹ️ Original note: The post-flip corpus scan found testing claims the
   earlier first-person scan missed **because they are first-person PLURAL**. Two are unambiguous:
   **171** *"We fish every lure we recommend"* and **40** *"We only recommend gear we've personally
   tested and trust"* — exactly the claim the 2026-08-15 About rewrite existed to kill. Two more are
@@ -556,6 +557,43 @@ Seasonal overlay on lead time. ✅ = already covered, don't re-queue:
   ℹ️ **Deliberately NOT fixed: post 1889** (the October report) still says *"all nine management
   regions are now open at once"*. It is a **dated monthly report** and that was true in October;
   per §7, dated ephemeral reports are allowed to age. Don't re-flag it.
+
+- ✅ **PUBLISHED 2026-12-27 (third pass) — SITE-WIDE §2 HONESTY + DISCLOSURE CLEANUP.** William:
+  *"clean it all up top to bottom site wide."* Scanned **all 102 published posts and pages**.
+  **Result: 0 testing claims, 0 duplicate disclosures, 0 top-of-post disclosures, 0 early-placed
+  disclosures.** Verified live cache-busted — every monetized page now shows exactly one
+  disclosure, classed `fbf-disclosure`, sitting at **85–95% of body depth**.
+  **What was actually wrong, and it was much bigger than the four posts the earlier scan found:**
+  • **31 posts carried a duplicate top-of-post disclosure.** Every one already had the house
+    disclosure at the bottom, so the top paragraph was pure duplication against the standing
+    bottom-only rule. **Stripping them also deleted 17 of the 26 testing claims**, because the
+    claims were written into those very paragraphs.
+  • **13 more claims survived** and got explicit edits — including **six region/hub pages**
+    (234, 236, 238, 240, 242, 273) saying *"We only list gear we'd actually tie on / run offshore"*,
+    which no earlier scan had ever covered because **nobody had scanned the PAGES, only the posts.**
+  • **7 items carried TWO disclosures** — the six region/hub pages plus post 40 had an older one
+    sitting mid-content above the gear block at ~60–70% depth, which is exactly the page-break
+    effect the bottom-only rule exists to prevent. Removed; the house one stays.
+  • Species-count copy fixed in four places (**1975, 1892, 1572, 298**) — the checker is **26**
+    species now, and the calendar page published that same morning said 22.
+  ✦ **THE METHODOLOGICAL LESSON, and it is the important one.** The first-person scan run earlier
+    the same day reported the corpus "clean" after finding exactly one violation. It was wrong by a
+    factor of twenty-six, for two reasons: **(1) it only matched first-person SINGULAR** ("I have
+    had") and the house voice is first-person PLURAL, so *"we fish every lure we recommend"* and
+    *"gear we've personally tested"* sailed straight through; **(2) it only scanned posts, not
+    pages.** When auditing for honesty, **match `we` as hard as `I`, and scan pages as well as
+    posts.** A clean scan result is only as good as the pattern list behind it.
+  ℹ️ Checked and found CLEAN: the three charter reviews (**144, 145, 146**) are written as
+    research-led profiles — *"consistently praised"*, *"has earned a strong reputation"* — with no
+    fabricated trips. §2's "never fabricate a charter review" line is being honoured. Post **172**
+    did say *"we reviewed them; they run excellent offshore trips"*, which overstated a profile into
+    a hands-on verdict; softened to *"see our write-up of their operation"*.
+  ℹ️ Replacement wording used throughout, worth reusing: *"Our gear picks are research-led — see
+    [how we research](/how-we-research/)."* It satisfies §2, and it sends traffic to the page that
+    makes the promise.
+  Scripts: `drafts/publish_sitewide_honesty.py` (31 strips + 17 edits, 47 items) and
+  `drafts/publish_disclosure_dedupe.py` (7 items). Both re-runnable, both assert single matches.
+  ⚠️ `drafts/publish_honesty_cleanup.py` is **superseded** by the two above — do not run it.
 
 ## 7.1 NEXT UP — the queue (set 2026-08-16)
 
