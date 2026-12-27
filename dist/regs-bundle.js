@@ -66,7 +66,7 @@
     },
     {
       key: 'snook', name: 'Snook', group: 'Inshore', guide: '/how-to-catch-snook-florida/',
-      fwc: FWC + 'snook/',
+      fwc: FWC + 'snook/', verified: '2026-12-27',
       note: 'Snook permit required in addition to a saltwater licence. Must stay whole until ashore; hook and line only.',
       zones: {
         atlantic: { size: '28–32" total length (slot)', bag: '1 per person per day',
@@ -93,7 +93,7 @@
     },
     {
       key: 'seatrout', name: 'Spotted Seatrout', group: 'Inshore', guide: '/how-to-catch-spotted-seatrout-florida/',
-      fwc: FWC + 'spotted-seatrout/',
+      fwc: FWC + 'spotted-seatrout/', verified: '2026-12-27',
       note: 'Managed in 9 regions. The slot is the same statewide; the bag limit is not.',
       zones: {
         atlantic: { size: '15–19" total length (slot)', bag: '3 per person per day (2 in Indian River Lagoon)',
@@ -117,7 +117,7 @@
     },
     {
       key: 'flounder', name: 'Flounder', group: 'Inshore', guide: '/how-to-catch-flounder-florida/',
-      fwc: FWC + 'flounder/',
+      fwc: FWC + 'flounder/', verified: '2026-12-27',
       note: 'Covers Gulf, southern, summer and fringed flounder.',
       zones: {
         atlantic: { size: '14" total length', bag: '5 per person',
@@ -128,7 +128,7 @@
     },
     {
       key: 'sheepshead', name: 'Sheepshead', group: 'Inshore', guide: '',
-      fwc: FWC + 'sheepshead/',
+      fwc: FWC + 'sheepshead/', verified: '2026-12-27',
       note: '',
       zones: {
         atlantic: { size: '12" total length', bag: '8 per person', season: YEAR_ROUND,
@@ -139,7 +139,7 @@
     },
     {
       key: 'pompano', name: 'Florida Pompano', group: 'Surf', guide: '/how-to-catch-pompano-florida/',
-      fwc: FWC + 'permit/',
+      fwc: FWC + 'permit/', verified: '2026-12-27',
       note: 'Hook and line only in state waters. No multiple hooks with natural bait; snatching prohibited.',
       zones: {
         atlantic: { size: '11" fork length', bag: '6 per person', season: YEAR_ROUND, seasonText: 'Open year-round' },
@@ -189,7 +189,7 @@
     },
     {
       key: 'cobia', name: 'Cobia', group: 'Nearshore', guide: '/cobia-fishing-florida-guide/',
-      fwc: FWC + 'cobia/',
+      fwc: FWC + 'cobia/', verified: '2026-12-27',
       note: '',
       zones: {
         atlantic: { size: '36" fork length', bag: '1 per person or 2 per vessel, whichever is less', season: YEAR_ROUND, seasonText: 'Open year-round' },
@@ -207,7 +207,7 @@
     },
     {
       key: 'hogfish', name: 'Hogfish', group: 'Reef', guide: '/how-to-catch-hogfish-florida/',
-      fwc: FWC + 'hogfish/',
+      fwc: FWC + 'hogfish/', verified: '2026-12-27',
       note: 'The Atlantic rule covers the Keys and waters south of Cape Sable.',
       zones: {
         atlantic: { size: '16" fork length', bag: '1 per person',
@@ -255,7 +255,7 @@
     },
     {
       key: 'red-snapper', name: 'Red Snapper', group: 'Reef', guide: '/florida-red-snapper-season-2026/',
-      fwc: FWC + 'snappers/', aggregate: true, verified: '2026-09-23',
+      fwc: FWC + 'snappers/', aggregate: true, verified: '2026-12-27',
       note: 'Atlantic: FWC executive order 26-33 (Sept 22, 2026) sets a single 14-day season, Oct 9–22, in state AND federal waters — 1 fish per person, no minimum size, inside a 10-fish snapper-grouper aggregate. You must declare each trip in FWC\'s Atlantic Red Snapper Reporting System before leaving the dock and carry a copy of the EFP; undeclared trips may not keep red snapper. Outside that window Atlantic harvest is closed. Gulf dates are separate and move every year — check FWC before you run offshore.',
       zones: {
         atlantic: { size: 'No minimum size during the Oct 9–22 season', bag: '1 per person (declared trips only)',
@@ -266,41 +266,79 @@
     },
     {
       key: 'gag-grouper', name: 'Gag Grouper', group: 'Reef', guide: '/florida-gag-grouper-season-2026/',
-      fwc: FWC + 'groupers/',
+      fwc: FWC + 'groupers/', verified: '2026-12-27',
       note: 'Gulf allows 4 grouper total per person per day across species; Atlantic allows 3 grouper/tilefish.',
       zones: {
         gulf: { size: '24" total length', bag: '2 per person within the 4-grouper aggregate',
-          season: { kind: 'openWindows', w: [['09-01', '09-30']] }, seasonText: 'Open Sep 1–30, 2026' },
+          season: { kind: 'openWindows', w: [['09-01', '09-30']] }, seasonText: 'Closed until Sep 1, 2027' },
         atlantic: { size: '24" total length', bag: '1 gag or black within the 3-grouper aggregate',
           season: { kind: 'openWindows', w: [['05-01', '08-01']] }, seasonText: 'Open May 1–Aug 1' }
       }
     },
     {
       key: 'red-grouper', name: 'Red Grouper', group: 'Reef', guide: '/how-to-catch-grouper-florida/',
-      fwc: FWC + 'groupers/',
-      note: 'Federal waters close Feb 1–Mar 31 seaward of 20 fathoms.',
+      fwc: FWC + 'groupers/', verified: '2026-12-27',
+      note: 'Atlantic red grouper is closed Jan 1–Apr 30 in all Atlantic state and federal waters, including all state waters off Monroe County on BOTH the Atlantic and Gulf sides. Federal waters carry additional seasonal and area closures — check FWC and NOAA before a federal-water trip.',
       zones: {
-        gulf: { size: '20" total length', bag: '2 per person within the 4-grouper aggregate', season: YEAR_ROUND, seasonText: 'State waters open year-round' },
+        gulf: { size: '20" total length', bag: '2 per person within the 4-grouper aggregate', season: YEAR_ROUND,
+          seasonText: 'Gulf state waters open year-round',
+          regionNote: 'Madison Swanson and Steamboat Lump are closed year-round; "The Edges" is closed Jan 1–Apr 30.' },
         atlantic: { size: '20" total length', bag: 'Up to 3 per person within the 3-grouper aggregate',
           season: { kind: 'openWindows', w: [['05-01', '12-31']] }, seasonText: 'Open May 1–Dec 31' }
       }
     },
     {
       key: 'black-grouper', name: 'Black Grouper', group: 'Reef', guide: '/how-to-catch-grouper-florida/',
-      fwc: FWC + 'groupers/',
-      note: '',
+      fwc: FWC + 'groupers/', verified: '2026-12-27',
+      note: 'Atlantic black grouper is closed Jan 1–Apr 30 in all Atlantic state and federal waters, including all state waters off Monroe County on BOTH the Atlantic and Gulf sides. Atlantic vessel limit: 2 gag/black combined per vessel per day, and for-hire captain and crew may not retain.',
       zones: {
-        gulf: { size: '24" total length', bag: '4 per person within the 4-grouper aggregate', season: YEAR_ROUND, seasonText: 'State waters open year-round' },
+        gulf: { size: '24" total length', bag: '4 per person within the 4-grouper aggregate', season: YEAR_ROUND,
+          seasonText: 'Gulf state waters open year-round',
+          regionNote: 'Gulf FEDERAL waters are closed Jan 1–Jun 30. State waters (to 9 miles) stay open.' },
         atlantic: { size: '24" total length', bag: '1 gag or black within the 3-grouper aggregate',
           season: { kind: 'openWindows', w: [['05-01', '12-31']] }, seasonText: 'Open May 1–Dec 31' }
       }
     },
     {
-      key: 'scamp', name: 'Scamp Grouper', group: 'Reef', guide: '/how-to-catch-grouper-florida/',
-      fwc: FWC + 'groupers/',
-      note: '',
+      key: 'amberjack', name: 'Greater Amberjack', group: 'Reef', guide: '/how-to-catch-amberjack-florida/',
+      fwc: FWC + 'amberjack/', verified: '2026-12-27',
+      note: 'The two coasts run on completely different calendars. The Gulf season is set by executive order each year — the 2026 window was Sep 1–Oct 13 and FWC has not posted 2027 dates, so check before a Gulf trip rather than assuming it repeats.',
       zones: {
-        gulf: { size: '16" total length', bag: 'Up to 4 per person within the 4-grouper aggregate', season: YEAR_ROUND, seasonText: 'State waters open year-round' },
+        gulf: { size: '34" fork length', bag: '1 per person',
+          season: { kind: 'openWindows', w: [['09-01', '10-13']] },
+          seasonText: 'Gulf 2026 season ran Sep 1–Oct 13; no 2027 dates posted' },
+        atlantic: { size: '28" fork length', bag: '1 per person',
+          season: { kind: 'closedWindows', w: [['04-01', '04-30']] },
+          seasonText: 'Open Jan–Mar and May–Dec; closed all April' }
+      }
+    },
+    {
+      key: 'black-drum', name: 'Black Drum', group: 'Inshore', guide: '/how-to-catch-black-drum-florida/',
+      fwc: FWC + 'black-drum/', verified: '2026-12-27',
+      note: 'One statewide rule — no Gulf/Atlantic split. Legal gear: hook and line, cast net, seine, spear or gig. No multiple hooks with natural bait; snatching prohibited.',
+      zones: {
+        atlantic: { size: '14–24" slot (one over 24" allowed)', bag: '5 per person per day', season: YEAR_ROUND, seasonText: 'Open year-round' },
+        gulf: { size: '14–24" slot (one over 24" allowed)', bag: '5 per person per day', season: YEAR_ROUND, seasonText: 'Open year-round' }
+      }
+    },
+    {
+      key: 'tripletail', name: 'Tripletail', group: 'Inshore', guide: '/how-to-catch-tripletail-florida/',
+      fwc: FWC + 'tripletail/', verified: '2026-12-27',
+      note: 'Hook and line only — no nets, no spearing. State regulations apply in federal waters. No multiple hooks with natural bait; snatching prohibited.',
+      zones: {
+        atlantic: { size: '18" minimum', bag: '2 per person per day', season: YEAR_ROUND, seasonText: 'Open year-round' },
+        gulf: { size: '18" minimum', bag: '2 per person per day', season: YEAR_ROUND, seasonText: 'Open year-round' }
+      }
+    },
+    {
+      key: 'scamp', name: 'Scamp Grouper', group: 'Reef', guide: '/how-to-catch-grouper-florida/',
+      fwc: FWC + 'groupers/', verified: '2026-12-27',
+      note: 'FWC executive order closes Gulf scamp and yellowmouth grouper Jan 1–Jun 30, 2027 in Gulf state waters excluding Monroe County, matching the new Gulf federal season.',
+      zones: {
+        gulf: { size: '16" total length', bag: 'Up to 4 per person within the 4-grouper aggregate',
+          season: { kind: 'closedWindows', w: [['01-01', '06-30']] },
+          seasonText: 'Closed Jan 1–Jun 30, 2027 (executive order)',
+          regionNote: 'The closure excludes Monroe County state waters, which follow the Atlantic rules.' },
         atlantic: { size: '20" total length', bag: 'Up to 3 per person within the 3-grouper aggregate',
           season: { kind: 'openWindows', w: [['05-01', '12-31']] }, seasonText: 'Open May 1–Dec 31' }
       }
