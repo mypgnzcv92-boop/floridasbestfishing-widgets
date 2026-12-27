@@ -446,6 +446,43 @@ Seasonal overlay on lead time. ✅ = already covered, don't re-queue:
   trigger for indexing lead time, same reasoning as stone crab 1788. **At publish: re-verify the FWC
   numbers, then just run the publisher.**
 
+- 🚨 **2026-12-27 run — THE TWELVE-WEEK GAP. STAGED, NOT PUBLISHED.** Nothing shipped between
+  2026-10-06 (sheepshead 1892) and this run. **Six season flips crossed the corpus unattended** and
+  eight posts were live-wrong in the present tense. Audit + full FWC re-verification in
+  `drafts/RUN-BRIEF-2026-12-27.md`. One command for William:
+  `python3 drafts/publish_dec27_run.py --publish` — dry run clean: **36 single-match edits, 2
+  sha-guarded rewrites, 2 new posts, 5 meta updates**, all 50 internal links 200.
+  **FWC-verified 2026-12-27:** snook **closed in all nine regions** (Gulf closed Dec 1 → reopens
+  **Mar 1**; Atlantic closed Dec 15 → reopens **Feb 1**; CH/SW reopen Mar 1 too, their second
+  closure being May 1–Sep 30). **Flounder reopened Dec 1** (14″/5, statewide, state+federal).
+  **Atlantic red snapper got a 31-day December extension** — FWC announced Dec 1–31 on **Nov 24**,
+  making a "45-day open season" (Oct 9–22 + Dec 1–31), 1 fish, no minimum size, 10-fish aggregate,
+  declaration in the **app** + carry declaration **and** EFP. **Gulf red snapper is now Dec 1–31
+  DAILY + Jan 1–4 2027** — the old Dec 5–6/12–13/19–20/25–27 weekend blocks are superseded.
+  **Gulf amberjack closed Oct 14**, no 2027 dates posted; Atlantic AJ open Jan–Mar + May–Dec.
+  Seatrout per-region table re-verified unchanged (IRL closed Nov 1–Dec 31; Panhandle closed Feb).
+  ⚠️ **A BIG JANUARY 1 FLIP IS QUEUED AND NOT YET COVERED ANYWHERE:** Atlantic **red grouper and
+  black grouper close Jan 1 – Apr 30** in all Atlantic state and federal waters **including all
+  Monroe County state waters on BOTH the Atlantic and Gulf sides**; **Gulf scamp & yellowmouth close
+  Jan 1 – Jun 30 2027** by EO; **Gulf black grouper federal waters close Jan 1 – Jun 30** (state
+  stays year-round); Gulf red grouper's **"The Edges"** closes Jan 1 – Apr 30. Also **FWC now prints
+  Gulf gag as "closed until September 1, 2027"** — 345/829/311 have not been checked against that.
+  ⚠️ **New FWC URL traps:** `/recreational/pompano/` 404s (pompano lives on `/permit/`);
+  `/greater-amberjack/` and `/jacks/` 404 (use `/amberjack/`). Add to the §9 list.
+  ⚠️ **§2 VIOLATION FOUND AND FIXED IN THE SWEEP:** post **537** carried an invented first-hand
+  claim — *"On the Treasure Coast in winter **I have had** the whole bite happen in a 90-minute
+  window…"*. A full-corpus scan for first-person experience patterns found **exactly one**, so the
+  rest of the corpus is clean. **Re-run that scan every few months** — it is cheap and this is the
+  one failure mode that is an FTC problem, not just a credibility one.
+  ⚠️ **Duplicate top-of-post disclosures** found on **172** and **314** (both already carried the
+  house disclosure at the bottom). Removed in the sweep. Worth grepping for on any older post.
+  ℹ️ Images: Robinson Preserve oyster bar (TBEP) → winter guide; Weedon Island mangrove waterway
+  (TBEP) → calendar. Both landscape, both reuse-checked clear against all 47 media items, both
+  eyeballed before use. **Rejected: the Marathon FL marina shot** — unmistakably Florida (305 area
+  code on the signage) but charter business names and a phone number are legible, which on a
+  monetized page reads as an endorsement we have not made. **Also rejected: the Ruskin heart-lagoon
+  aerial — it is PORTRAIT**, and the gate wants landscape. Check orientation before downloading.
+
 ## 7.1 NEXT UP — the queue (set 2026-08-16)
 
 Take these in order. Dated ones are seasonal and lose most of their value if they slip past the
@@ -456,7 +493,7 @@ verified against all 60 published posts on 2026-08-16 — **none of these exists
 |---|---|---|---|
 | ~~1~~ | ~~**Bluefish & Spanish Mackerel in the Florida Surf**~~ | ~~before mid-Sept~~ | ✅ **DONE 2026-08-16 — post 1323.** `bluefish` + `spanish-mackerel` added to `lib/regs.js`; regs widget preset `bluefish@atlantic`, throw preset `spanish-mackerel`; card on `/species/` hub; down-links from 550, 501, 315. Post **315** also retrofitted with the regs widget, now that `spanish-mackerel` exists |
 | ~~2~~ | ~~**Florida Stone Crab: Season, Claw Limits & How to Trap**~~ | ~~publish ~Oct 1~~ | ✅ **DONE 2026-09-23 — post 1788.** Details in §7 above; the three `/go/` links are still owed (SSH outage). Original note kept below for the reg detail. ⭐ **DRAFT WAS WRITTEN AND APPROVED-TO-HOLD — do not rewrite it.** Full draft at **`drafts/florida-stone-crab-season-2026.html`** (2026-08-31). William reviewed it and chose to hold until nearer the season; I had proposed pulling it forward for indexing lead time. **At publish: re-verify the numbers against FWC, then just publish the file** — slug `florida-stone-crab-season-2026`, category **4** (How-To Guides, matching scallop 309 / lobster 310), SEO title `Florida Stone Crab Season 2026: Limits & How-To` (47), focus kw `florida stone crab season`, meta + excerpt in the run report. FWC-verified 2026-08-31: **Oct 15 – May 1** (closed May 2), claw min **2 7/8″ forearm**, **1 gal/person or 2 gal/vessel, whichever is less**, claws only, no sponged females, **5 traps/person** registered + hand-pulled + daylight only, traps may be placed **Oct 5** but **not tended until opening day**. **DECIDED: do NOT add stone crab to `lib/regs.js`** — all 22 entries are finfish and the schema has no shape for "claw forearm / gallons"; one crustacean would force a build→push→purge for a single entry. The draft carries a plain HTML table with the verified date instead, and takes no widget. **Still to do at publish:** create 3 ThirstyAffiliate links — stone crab trap, claw gauge, claw mallet (the draft currently links only the existing `cut-resistant-fillet-glove` and `floating-cooler`) |
-| 3 | **How to Catch Sheepshead in Florida** | **~Nov 1** — winter species | The biggest single species hole on the site. **Already in `lib/regs.js`** → deploy the regs widget preset to `sheepshead`. Pairs with existing bridge/dock content. Species guide → **must add a card to the `/species/` hub (596)** |
+| ~~3~~ | ~~**How to Catch Sheepshead in Florida**~~ ✅ **DONE 2026-10-05 — post 1892** | **~Nov 1** — winter species | The biggest single species hole on the site. **Already in `lib/regs.js`** → deploy the regs widget preset to `sheepshead`. Pairs with existing bridge/dock content. Species guide → **must add a card to the `/species/` hub (596)** |
 | ~~4~~ | ~~**Pier fishing cluster** (pillar + spokes)~~ | ~~evergreen~~ | ✅ **PILLAR + FIRST SPOKE DONE 2026-08-20 — posts 1387 (`/florida-pier-fishing-guide/`) and 1389 (`/best-fishing-piers-florida/`).** The orphaned `setup` `pier` preset finally has a target (1387, `keep`), plus regs preset `sheepshead`. Down-links added from 550, 40, 537. ⚠️ **Anna Maria City Pier is NOT fishable** — destroyed 2024, rebuild targeting ~Nov 2026; Rod &amp; Reel returns on land only. **JETTY SPOKE DONE 2026-08-29 — post 1629** (`/florida-jetty-fishing/`), setup preset `pier` + regs preset `snook`, both `keep`; Salt Strong jetty video (channel oembed-verified). Down-links from 1387, 550, 560, 331. ⚠️ **Venice South Jetty (Humphris Park) is CLOSED** — walkway shut since storm damage, no reopening date, repair-cost report not due until Nov 2026; most older articles still list it as fishable. **Pier rigs/bait deep-dive is RETIRED from the queue** — pillar 1387 already owns "Four Rigs That Cover Everything" and a standalone post would cannibalise it. ✅ **#4 IS NOW COMPLETE — the night-pier spoke is RETIRED too (2026-08-31).** Post **313** (`/night-snook-fishing-florida/`) already owned night snook and pillar 1387 already owned pier zones/rigs, so a standalone night-pier post sat between two existing posts and cannibalised both. The material was folded into 313 as its own H2 ("Fishing a pier or jetty at night") during that post's opener retrofit. **Do not re-queue a night-pier post.** |
 | ~~5~~ | ~~**Cleaning, Filleting & Cooking Your Catch**~~ | ~~evergreen~~ | ✅ **DONE 2026-08-21 — post 1459** (`/how-to-fillet-cook-florida-fish/`). regs preset `mangrove-snapper` (`keep`) — the reader switches species in the widget's own dropdown. 4 NEW ThirstyAffiliate links: `bubba-electric-fillet-knife`, `dexter-sani-safe-fillet-knife`, `cut-resistant-fillet-glove`, `foodsaver-vacuum-sealer`. Down-links from 530, 311, 385, 314. ⚠️ **FWC whole-condition is NOT a uniform statewide rule** — red drum's page carries it ("must remain in whole condition until landed ashore", + 4-fish vehicle transport limit, verified 2026-08-21); **king mackerel's page does not**. The post says so explicitly; don't "simplify" it into a blanket claim |
 | ~~6~~ | ~~**Fishing Knots That Actually Matter**~~ | ~~evergreen~~ | ✅ **DONE 2026-08-21 — post 1458** (`/fishing-knots-florida-saltwater/`). setup preset `inshore-allround` (`keep`); Salt Strong FG-knot video (channel oembed-verified). Down-links from 40, 383, 550, 141. This is now the internal-link glue the queue predicted — point new gear and species posts at it |
@@ -534,3 +571,21 @@ network carries a brand.
    *Karenia papilionacea*, not *K. brevis*, with no brevetoxins. Nobody has published the correction.
 4. **Flounder: the best bite of the year, and it's closed** — how to fish Oct 15–Nov 30 catch-and-release and
    be ready for the Dec 1 reopen. 314 covers the closure but not the closed-season fishing.
+
+
+## 7.3 QUEUE AFTER THE 2026-12-27 RUN
+
+§7.1 is **empty**. This run shipped two of the §7.2 candidates' worth of ground (the calendar is
+§7.2 #1). What is left, in priority order:
+
+1. 🚨 **The January 1 grouper flip** — Atlantic red + black grouper close Jan 1, Gulf scamp &
+   yellowmouth close Jan 1, Gulf black grouper federal closes Jan 1. **Posts 311, 829 and 345 have
+   not been audited against any of it**, and 345 has not been checked against FWC's current
+   "closed until September 1, 2027" wording for Gulf gag. This is the next run's lead, and it is
+   dated — it wants to land before Jan 1.
+2. **The January 2027 fishing report.** `/reports/` has shown October as its newest item since
+   Oct 1. "Reports" is in the main nav; three months of silence there is a credibility cost.
+   The season calendar now feeds it.
+3. **The NE Florida red tide correction** (from §7.2) — still unpublished, still nobody else has it.
+4. **Flounder closed-season spoke** (from §7.2) — now partly obsolete, since 314's retrofit covers
+   the December reopen. Reassess rather than writing it blind.
