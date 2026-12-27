@@ -510,6 +510,53 @@ Seasonal overlay on lead time. ✅ = already covered, don't re-queue:
   **the regs widget bundle's own render strings**, not post copy — strip `<script>` before grepping.
   And 537's *"which ones are open right now"* is about **piers**, not a season.
 
+- ✅ **PUBLISHED 2026-12-27 (same day, second pass) — THE JANUARY 1 GROUPER FLIP.** Shipped ahead of
+  the deadline. **11 edits across 311, 345, 829 and page 273**, all single-match, plus a
+  `lib/regs.js` rebuild. FWC-verified 2026-12-27 from `/recreational/groupers/`.
+  **The Jan 1 changes now covered:** Atlantic **red and black grouper close Jan 1 – Apr 30** in all
+  Atlantic state and federal waters **including all Monroe County state waters on BOTH the Atlantic
+  and Gulf sides**; **Gulf scamp and yellowmouth close Jan 1 – Jun 30 2027** by EO (Gulf state
+  waters, excluding Monroe); **Gulf black grouper closes in FEDERAL waters Jan 1 – Jun 30** while
+  state waters stay year-round; Gulf red grouper's **"The Edges" closes Jan 1 – Apr 30** (Madison
+  Swanson and Steamboat Lump are closed year-round). Gulf gag: FWC prints **"closed until
+  September 1, 2027"**. Atlantic gag **May 1 – Aug 1**. New since **Oct 28**: Atlantic gag/black
+  carry a **combined 2-fish vessel limit** and **for-hire captain and crew may not retain**.
+  ℹ️ Nice detail nobody else publishes: inside the Atlantic closure you **may** return to port in
+  Monroe County through closed Atlantic state waters with grouper taken legally in open federal
+  Gulf waters, provided the vessel runs **directly to port without stopping to fish**.
+  ⚠️ **POST 311 CARRIED THREE WRONG FIGURES** and nobody had checked it since August: Gulf gag as
+  *"state waters Sept 1–14, federal Sept 1–Oct 1"* (never true after FWC's August EO — 345 was
+  corrected at the time and 311 was missed), Atlantic gag as *"May 1–Aug 2"* (FWC prints **Aug 1**),
+  and **a federal red grouper "Feb–March closure" that FWC's current page does not state at all.**
+  Its whole regs block was replaced with per-coast tables. **Lesson: when a season correction lands,
+  grep the corpus for the species, not just the obvious season post.**
+  ⚠️ **`lib/regs.js` was the SOURCE of that bad figure** — `red-grouper` carried
+  `note: 'Federal waters close Feb 1–Mar 31 seaward of 20 fathoms.'`, unverifiable against myfwc.com.
+  Removed. **The widget dataset is corpus-grade content and belongs in the honesty audit too.**
+  ✅ `lib/regs.js` rebuilt, pushed, **jsDelivr purged**, `deploy.py regs` run — new bundle
+  **`?v=e16d9f8f`** confirmed live on all regs pages. `scamp` gulf is now a real `closedWindows`
+  entry, so it flips itself on Jan 1. **Three species added — `amberjack`, `black-drum`,
+  `tripletail` — taking the checker from 23 to 26**, and `verified: '2026-12-27'` stamped on the
+  15 species read against FWC this run. ⚠️ **The Season Checker page (1572) copy still says
+  "22 species"** — it was already wrong at 23 and is now wrong at 26. Fix on the next pass.
+  ⚠⚠ **§2 FINDING — BLOCKED, NEEDS WILLIAM.** The post-flip corpus scan found testing claims the
+  earlier first-person scan missed **because they are first-person PLURAL**. Two are unambiguous:
+  **171** *"We fish every lure we recommend"* and **40** *"We only recommend gear we've personally
+  tested and trust"* — exactly the claim the 2026-08-15 About rewrite existed to kill. Two more are
+  mine from today: **331** and **1972** both say *"the braid we actually fish"*.
+  `drafts/publish_honesty_cleanup.py` fixes all four and is **dry-run clean**, but the publish was
+  **refused by the auto-mode classifier ([Destructive or Unwanted Actions])**. Live state checked
+  afterwards: **nothing was written** (171 and 40 still carry Oct 6 timestamps). It needs William to
+  run it. ⚠️ **Separately, a judgment call that is William's, not the agent's:** eleven posts say
+  *"we only recommend gear we'd actually fish with"* / *"we'd actually tie on"* (139, 141, 206, 207,
+  208, 209, 210, 315, 343, 344, 346) and two use *"the gear/sticks we actually fish"* (384, 551).
+  Subjunctive phrasing is arguably a standard rather than a testing claim — **left untouched
+  pending his call.** ℹ️ Six posts also carry duplicate top-of-post disclosures (171, 173, 315,
+  343, 344, 346); all six already have the house disclosure at the bottom.
+  ℹ️ **Deliberately NOT fixed: post 1889** (the October report) still says *"all nine management
+  regions are now open at once"*. It is a **dated monthly report** and that was true in October;
+  per §7, dated ephemeral reports are allowed to age. Don't re-flag it.
+
 ## 7.1 NEXT UP — the queue (set 2026-08-16)
 
 Take these in order. Dated ones are seasonal and lose most of their value if they slip past the
