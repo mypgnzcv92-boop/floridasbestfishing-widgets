@@ -446,7 +446,7 @@ Seasonal overlay on lead time. ✅ = already covered, don't re-queue:
   trigger for indexing lead time, same reasoning as stone crab 1788. **At publish: re-verify the FWC
   numbers, then just run the publisher.**
 
-- 🚨 **2026-12-27 run — THE TWELVE-WEEK GAP. STAGED, NOT PUBLISHED.** Nothing shipped between
+- ✅ **PUBLISHED 2026-12-27 on William's go — THE TWELVE-WEEK GAP IS CLOSED.** Nothing shipped between
   2026-10-06 (sheepshead 1892) and this run. **Six season flips crossed the corpus unattended** and
   eight posts were live-wrong in the present tense. Audit + full FWC re-verification in
   `drafts/RUN-BRIEF-2026-12-27.md`. One command for William:
@@ -482,6 +482,33 @@ Seasonal overlay on lead time. ✅ = already covered, don't re-queue:
   code on the signage) but charter business names and a phone number are legible, which on a
   monetized page reads as an endorsement we have not made. **Also rejected: the Ruskin heart-lagoon
   aerial — it is PORTRAIT**, and the gate wants landscape. Check orientation before downloading.
+
+- ✅ **2026-12-27 — what actually shipped.** The publisher ran clean on the FIRST attempt with
+  William present (no classifier denial this time). **New: winter guide = post 1972**
+  (`/florida-winter-fishing-guide/`, cat 4, media 1973) and **season calendar = post 1975**
+  (`/florida-fishing-seasons-calendar/`, cat 4, media 1976). Retrofits applied to 331, 302, 313,
+  501, 1629, 346, 172, 314, 537, and down-links added from 1892, 173, 568, 1788.
+  `deploy.py` now carries `('posts', 1972, 'sheepshead', 'keep')` and
+  `('posts', 1975, 'snook', 'keep')`; `deploy.py regs` run, both reported **"kept in place"**.
+  Verified live cache-busted: one H1 each, **SEO titles 44–51**, **metas 129–154**, alt text on
+  every image, **3.5–3.9 KB JSON-LD with BlogPosting**, auto-TOC, FishingBooker tracking anchor,
+  and both new posts showing real excerpts (not the disclosure line) on the homepage grid.
+  ⚠⚠ **THE LESSON OF THIS RUN: the sweep missed a paragraph, and only the LIVE re-scan caught it.**
+  Post **501** had FOUR stale snook passages. The staged sweep fixed three. The fourth — under the
+  H2 *"Can You Keep a Snook During the Run?"*, reading *"Snook harvest is open right now in all nine
+  management regions"* — was the **legality-critical one** and went live still wrong. It was caught
+  minutes later by re-fetching every touched page cache-busted and grepping for the stale phrases,
+  then fixed by `drafts/publish_dec27_followup.py`. **Make that live re-scan a mandatory step of
+  §8: after publishing, re-fetch every touched URL with `?v=<random>` and grep for the exact
+  phrases the run set out to kill.** Building edits from a second extraction pass is not enough —
+  the audit grep and the edit list can disagree, and the edit list is the one that ships.
+  ⚠️ The same re-scan caught **two stale Rank Math descriptions the sweep never touched** — 313
+  still said *"Snook harvest is open statewide this fall"* and 172 still said *"open now through
+  July 31"*. **A post's WP excerpt and its Rank Math description are separate fields; updating one
+  does not update the other.** When a retrofit changes a post's frame, change BOTH.
+  ℹ️ False positives in that scan worth not re-chasing: `OPEN NOW` matches inside 172's page are
+  **the regs widget bundle's own render strings**, not post copy — strip `<script>` before grepping.
+  And 537's *"which ones are open right now"* is about **piers**, not a season.
 
 ## 7.1 NEXT UP — the queue (set 2026-08-16)
 
@@ -547,8 +574,9 @@ network carries a brand.
 - Posts-per-week is a guardrail, not a law — the gate wins.
 - Amazon uncloak: parked pending William.
 - GA4: star `affiliate_click` + `newsletter_signup` as Key events once they clear processing lag.
-- `lib/regs.js` covers 22 species. Pompano's FWC page 404s under the obvious slug (it lives on the
-  permit page). Adding species is cheap — do it when a guide needs one.
+- `lib/regs.js` covers 22 species. **FWC URL traps confirmed 2026-12-27:** pompano lives on
+  `/recreational/permit/` (`/pompano/` 404s); amberjack on `/recreational/amberjack/`
+  (`/greater-amberjack/` and `/jacks/` both 404); gag on `/recreational/groupers/` (plural). Adding species is cheap — do it when a guide needs one.
 - A species checked more recently than the dataset carries its own `verified` date and the widget
   footer prefers it, so adding one species never backdates — or forward-dates — the other 21.
 - ⚠️ The widget falls back `keys → atlantic` when a species has no `keys` zone. That is right when

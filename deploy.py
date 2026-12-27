@@ -145,6 +145,8 @@ DEPLOY = {
             ('posts', 530, 'mangrove-snapper'), ('posts', 301, 'mangrove-snapper'),
             ('posts', 319, 'yellowtail-snapper@keys'), ('posts', 332, 'mutton-snapper@keys'),
             ('posts', 172, 'red-snapper'), ('posts', 302, 'red-snapper@atlantic'),
+            ('posts', 1972, 'sheepshead', 'keep'),  # winter fishing guide (2026-12-27) — authors its own marker
+            ('posts', 1975, 'snook', 'keep'),       # season calendar (2026-12-27) — authors its own marker
             ('posts', 829, 'gag-grouper', 'keep'),  # grouper tackle guide (2026-08-16) — authors its own placement
             ('posts', 1290, 'mullet', 'keep'),  # cast net guide (2026-08-16) — widget sits inside its own bite band
             ('posts', 501, 'snook', 'keep'),  # mullet run pillar — was hand-placed and unmanaged until 2026-08-16
