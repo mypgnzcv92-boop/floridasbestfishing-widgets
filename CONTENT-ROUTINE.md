@@ -686,7 +686,7 @@ network carries a brand.
    be ready for the Dec 1 reopen. 314 covers the closure but not the closed-season fishing.
 
 
-- 🗓️ **2026-12-29 run — the January 2027 report + the Panhandle refresh. STAGED, NOT PUBLISHED.**
+- ✅ **PUBLISHED 2026-12-29 on William's go — the January 2027 report + the Panhandle refresh.**
   §7.3 #1 (the Jan 1 grouper flip) shipped on 12-27, so this run takes **§7.3 #2, the January report**,
   plus the **step-7 region refresh** overdue on the Panhandle (83, last touched 2026-10-06, 84 days).
   One command for William: `python3 drafts/publish_january_2027.py --publish` — dry run clean:
@@ -729,6 +729,30 @@ network carries a brand.
   ℹ️ The page-83 publisher extracts the four `FBF:*` marker blocks **and** the disclosure from the LIVE
   page at write time and asserts the `/go/` set cannot shrink, so no loader `?v=` is ever hand-written.
   Reuse that shape for the remaining region refreshes.
+
+- ✅ **2026-12-29 — what actually shipped.** **January report = post 2129**
+  (`/florida-fishing-report-january-2027/`, cat 1, media **2131**) and **page 83 (Panhandle)
+  rewritten**. Retrofits applied to **1889, 1972, 1975 and page 659**, plus 1889's Rank Math
+  description de-dated. Verified live cache-busted: **one H1 each**, SEO title **51**, meta **148**,
+  **3,949 B / 3,429 B JSON-LD** with BlogPosting, auto-TOC, **alt text on all 4 images**, the
+  FishingBooker tracking anchor present, exactly one disclosure on each, all three `FBF:*` widgets
+  still mounted on 83 with their live `?v=` hashes (`tide ce2d750e`, `solunar 68e47087`,
+  `whatsthrow cda6b572`), all five `/go/` links intact, and 2129 showing its real excerpt (not the
+  disclosure line) on both the homepage grid and `/reports/`. Stale-phrase grep clean on all three
+  touched URLs. **No `lib/regs.js` change, so no build/push/purge.**
+  ⚠️ **MEDIA UPLOAD NEEDS `Content-Disposition`.** `POST wp/v2/media` with raw bytes and only
+  `Content-Type: image/jpeg` returns **HTTP 400**. You must also send
+  `Content-Disposition: attachment; filename="<slug>.jpg"`. The first run created the post and then
+  died on this; the live-state check showed post-only, and the re-run was clean because the publisher
+  looks the slug up and **updates** instead of creating a second post. **Keep that
+  slug-lookup-then-update shape in every publisher** — it is what makes a mid-script failure safe.
+  ⚠️ **PUT A LITERAL EM DASH IN A POST TITLE, NEVER `&mdash;`.** The title was sent as
+  `Florida Fishing Report &mdash; January 2027: ...` and the card grid rendered the entity
+  **visibly, as text**, on the homepage and `/reports/`. 1889 stores a literal `—`, which is why it
+  looks right. Body HTML is fine with entities; the **title field is not**. Fixed post-publish.
+  ℹ️ False alarm not to re-chase: a post-publish check for the full excerpt string on the card grid
+  **fails by design** — the card truncates at ~110 chars with an ellipsis. Check for the opening
+  clause, or just check that the disclosure line is absent.
 
 ## 7.3 QUEUE AFTER THE 2026-12-27 RUN
 

@@ -41,14 +41,15 @@ IMG_SLUG = 'florida-seagrass-flat-kayak-anglers-dunedin'
 IMG_ALT = ('Two kayak anglers fishing a shallow seagrass flat at low tide near '
            'Dunedin on Florida\u2019s Gulf coast')
 
-def req(path, method='GET', data=None, ctype='application/json', raw_url=None):
+def req(path, method='GET', data=None, ctype='application/json', raw_url=None,
+        extra_headers=None):
     url = raw_url or f'{WP}/wp-json/{path}'
     body = None
     if data is not None:
         body = data if isinstance(data, bytes) else json.dumps(data).encode()
-    r = urllib.request.Request(url, data=body, method=method,
-                               headers={'Authorization': AUTH, 'User-Agent': UA,
-                                        'Content-Type': ctype})
+    hdrs = {'Authorization': AUTH, 'User-Agent': UA, 'Content-Type': ctype}
+    hdrs.update(extra_headers or {})
+    r = urllib.request.Request(url, data=body, method=method, headers=hdrs)
     with urllib.request.urlopen(r, timeout=60) as resp:
         t = resp.read().decode()
     return json.loads(t) if t.strip().startswith(('{', '[')) else t
@@ -169,7 +170,9 @@ else:
     r = urllib.request.Request(IMG_URL, headers={'User-Agent': UA})
     raw = urllib.request.urlopen(r, timeout=60).read()
     m = req('wp/v2/media', 'POST', raw, ctype='image/jpeg',
-            raw_url=f'{WP}/wp-json/wp/v2/media')
+            raw_url=f'{WP}/wp-json/wp/v2/media',
+            extra_headers={'Content-Disposition':
+                           f'attachment; filename="{IMG_SLUG}.jpg"'})
     mid = m['id']
     req(f'wp/v2/media/{mid}', 'POST', {'slug': IMG_SLUG, 'alt_text': IMG_ALT,
                                        'title': IMG_ALT})
