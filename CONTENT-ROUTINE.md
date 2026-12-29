@@ -686,6 +686,50 @@ network carries a brand.
    be ready for the Dec 1 reopen. 314 covers the closure but not the closed-season fishing.
 
 
+- 🗓️ **2026-12-29 run — the January 2027 report + the Panhandle refresh. STAGED, NOT PUBLISHED.**
+  §7.3 #1 (the Jan 1 grouper flip) shipped on 12-27, so this run takes **§7.3 #2, the January report**,
+  plus the **step-7 region refresh** overdue on the Panhandle (83, last touched 2026-10-06, 84 days).
+  One command for William: `python3 drafts/publish_january_2027.py --publish` — dry run clean:
+  **1 new post, 1 sha-guarded page rewrite, 4 single-match edits, 2 Rank Math updates**; all 23
+  internal links in the new post verified 200 and all 6 `/go/` links verified **301 → tagged Amazon**.
+  Full detail in `drafts/RUN-BRIEF-2026-12-29.md`.
+  **FWC-verified 2026-12-29 — the January 1 picture:** the **whole Atlantic grouper complex** (red,
+  black, scamp, yellowfin, yellowmouth, rock/red hind, coney/graysby) prints **"Open May 1 – Dec. 31"**,
+  so it closes Jan 1 – Apr 30 **including all Monroe County state waters on both sides of the Keys**;
+  **Atlantic red snapper** prints "Open December 1 - 31" state and federal, EFP only, **no 2027 dates**;
+  **Gulf scamp & yellowmouth** closed Jan 1 – Jun 30, **Gulf black and yellowfin close in FEDERAL waters
+  only**, Gulf red grouper year-round with **"The Edges" closed Jan 1 – Apr 30**, **Gulf gag "closed
+  until September 1, 2027"**; **IRL seatrout REOPENS Jan 1** (15–19″, **2/person**, nothing over 19″).
+  **Gulf red snapper's last day is Jan 4** (`Dec. 1 - 31 (Daily)` then `Jan. 1 - 4, 2027 (Daily)`).
+  **Snook closed in all nine regions all month** — Gulf "December 1 – end of February" → **Mar 1**,
+  Atlantic "December 15 – January 31" → **Feb 1**.
+  **Atlantic greater amberjack is OPEN in January** — 28″ FL, 1/person, "January–March and May–December,
+  closed April". Gulf AJ shut since Oct 14 with no 2027 dates. Worth knowing: it is the one thing left
+  to drop on when the Atlantic grouper shuts.
+  ⚠️ **Jan 31 is a Panhandle-only trout deadline.** The Panhandle is the ONLY seatrout region with a
+  February closure (open Mar 1 – Jan 31). Easy to miss because every other region is year-round or has
+  a different window. Don't write "seatrout is open statewide" in a February post.
+  🌊 **ACTIVE RED TIDE, Panhandle.** FWC's **Dec 22** status report: *K. brevis* in **29 Northwest
+  Florida samples**, **bloom concentrations (>100,000 cells/L) in 10 samples across Bay and Gulf
+  counties**, fish kills AND respiratory irritation reported in **Bay County**; background only in 5
+  Southwest Florida samples. **Next status report Wed Dec 30.** Both drafts link FWC's live status page
+  instead of hard-coding the bloom — a "right now" claim about a moving bloom has a one-week fuse,
+  which is the split-season lesson applied to water quality.
+  ⚠️ **NEW FWC URL traps:** `/recreational/mackerel/` and `/recreational/spiny-lobster/` both **404** —
+  use `/spanish-mackerel/`, `/king-mackerel/` and `/lobster/`.
+  ⚠️ **Unsplash cannot be curled** — `unsplash.com/napi/search/photos` and the photo pages both return
+  **401** to curl. The photo pages read fine through WebFetch, but WebFetch returns rendered text and
+  **not the `<head>`**, so `og:image` is unreachable; take the `<img>` src instead. `images.unsplash.com`
+  itself serves fine to curl, so the workflow is: WebFetch the photo page → take the
+  `photo-<digits>-<hex>` segment → curl the CDN → check `sips` dimensions → **look at it**.
+  ℹ️ **Page 83 had ZERO headings and ZERO internal links** — "Top Species" and friends were bold
+  paragraphs, so it had no TOC and no structure, and it linked to nothing on the site. The same is
+  almost certainly true of the rest of the 2026-10-06 cohort (**77, 79, 81, 230**). Budget a heading +
+  internal-link pass into each region refresh rather than treating it as a seasonal-copy update.
+  ℹ️ The page-83 publisher extracts the four `FBF:*` marker blocks **and** the disclosure from the LIVE
+  page at write time and asserts the `/go/` set cannot shrink, so no loader `?v=` is ever hand-written.
+  Reuse that shape for the remaining region refreshes.
+
 ## 7.3 QUEUE AFTER THE 2026-12-27 RUN
 
 §7.1 is **empty**. This run shipped two of the §7.2 candidates' worth of ground (the calendar is
