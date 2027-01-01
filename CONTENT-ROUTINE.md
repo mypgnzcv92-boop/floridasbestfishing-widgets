@@ -770,3 +770,30 @@ network carries a brand.
 3. **The NE Florida red tide correction** (from §7.2) — still unpublished, still nobody else has it.
 4. **Flounder closed-season spoke** (from §7.2) — now partly obsolete, since 314's retrofit covers
    the December reopen. Reassess rather than writing it blind.
+
+- 🗓️ **2027-01-01 run — STAGED, NOT PUBLISHED: Keys region page (79) refresh.** Unattended run. One
+  command for William: `python3 drafts/publish_keys_79.py --publish` — dry run clean: sha-guarded
+  rewrite (11,132 → 14,845 B, **1 → 9 H2s**, 14 H3s), all four `FBF:*` blocks + disclosure re-read from
+  live, 5/5 `/go/` kept and verified 301 → tagged Amazon, **19 internal links all 200** (was 7),
+  Rank Math title `Florida Keys Fishing Guide: Species, Spots & Seasons` (52), meta 146. The publisher
+  re-scans the live page cache-busted afterwards and greps for the kill phrases.
+  **FWC-verified 2027-01-01:** all Monroe County state waters follow the **Atlantic** grouper rules
+  (red/black/scamp/yellowfin/yellowmouth/hinds/coney/graysby "Open May 1 – Dec. 31" → closed Jan 1 –
+  Apr 30; gag May 1 – Aug 1; 1 gag-or-black, 2/vessel combined, for-hire crew zero). **Keys snook are
+  in the SOUTHWEST region** (runs "through the Florida Keys to the Monroe/Miami-Dade county line") →
+  closed Dec 1 – end Feb and May 1 – Sep 30, so they reopen **Mar 1**, not Feb 1 like Miami-Dade.
+  Lobster Aug 6 – Mar 31, 6/person; **2027 sport season Jul 28–29**. Hogfish Atlantic/Keys 16″ FL/1,
+  May 1 – Oct 31. Yellowtail 12″/10, mutton 18″/5, both year-round inside the 10-snapper aggregate.
+  Permit SPZ 22″ FL/1, 2/vessel, closed Apr 1 – Jul 31. Bonefish + tarpon C&R.
+  ⚠️ Page 79 said bonefish were "best from fall through spring" — **FWC says peak is March–October.** Fixed.
+  ⚠️ Also fixed: "honest recommendations" (→ research-led + /how-we-research/, §2) and the dead
+  "Check back for our Florida Keys Fishing Report" promise.
+  🌊 **Red tide, FWC Dec 30:** *K. brevis* in 15 NW FL samples, bloom-level in 2 (Bay, Gulf), kills +
+  respiratory irritation Gulf County; next report **Jan 6**. Shrinking from Dec 22 (29 samples / 10 bloom).
+  Third-party sites still print the Dec 22 "29 samples" figure.
+  **Proposed, awaiting William:** §7.3 #3 reframed as an evergreen *"Florida red tide & fishing: read
+  FWC's map, fish around a bloom"* post (slug `florida-red-tide-fishing`, no duplicate on the site).
+  Outline in the run's plan; full draft only on his yes.
+  **Next region refreshes:** Southeast **81** (0 H2s, 0 internal links — worst), then Tampa Bay 77, Mosquito Lagoon 230.
+  **Watch:** Gulf red snapper last day **Jan 4** — 172/302/1975/2129 were written descriptively; grep them
+  cache-busted on the next publish anyway.
